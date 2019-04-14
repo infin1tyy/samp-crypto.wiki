@@ -1,5 +1,3 @@
-## scrypt_hash
-
 * scrypt_hash(password[], dest[], size = sizeof dest, n, r, p)
   * password - The password to be hashed. (Must be 1 char at minimum)
   * dest - Where the hashed password is stored.
